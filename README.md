@@ -18,8 +18,6 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
   />
 </a>
 
-
-<br/>
 <details>
 <summary><b>My Github Statisic</b><i>(Click to expand!)</i></summary>
 <br/>
