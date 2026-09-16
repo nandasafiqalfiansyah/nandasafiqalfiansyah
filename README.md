@@ -9,8 +9,7 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 [![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter,git,kubernetes,docker,c,vim,apple)](https://skillicons.dev)
 
 ### Suport me
-[![Saweria](https://img.shields.io/badge/-SAWERIA-orange?style=for-the-badge)](https://saweria.co/podev)
-
+[![Saweria](https://img.shields.io/badge/-SAWERIA-orange?style=for-the-badge)](https://saweria.co/podev) [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Support%20Me-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/nandasafiqalfiansyah)
 <a href="https://github.com/sponsors/nandasafiqalfiansyah">
   <img
     width="100%"
