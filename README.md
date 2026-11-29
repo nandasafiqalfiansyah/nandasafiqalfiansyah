@@ -31,8 +31,6 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 
 ### Artikel Terbaru
 
-Daftar ini diperbarui otomatis dari [Posts API](https://ndav.my.id/api/v1/posts).
-
 <!-- BLOG-POST-LIST:START -->
 - [Near miss: the bill-paying agent that would have read "I can't see the ledger" as "nothing paid today"](https://ndav.my.id/posts/near-miss-the-bill-paying-agent-that-would-have-read-i-cant-see-the-ledger-as-nothing-paid) · *Swift Bot Labs (Open-Source) · 29 November 2026*
 - [Deterministic Chart Animation in the Browser: Let the Frame Index Be Your Clock](https://ndav.my.id/posts/deterministic-chart-animation-in-the-browser-let-the-frame-index-be-your-clock) · *YananLee (Open-Source) · 29 November 2026*
