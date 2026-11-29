@@ -19,12 +19,12 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 </a>
 
 <details>
-<summary><b>My Github Statisic</b><i>(Click to expand!)</i></summary>
+<summary><b>My GitHub Statistics</b> <i>(Click to expand!)</i></summary>
 <br/>
 <p align="left">
 <a href="https://github.com/nandasafiqalfiansyah">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nandasafiqalfiansyah&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nandasafiqalfiansyah&layout=compact&langs_count=8&theme=algolia"/>
+  <img height="180em" alt="Nanda's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nandasafiqalfiansyah&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" alt="Nanda's top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandasafiqalfiansyah&layout=compact&langs_count=8&theme=algolia"/>
 </a>
 </p>
 </details>
