@@ -6,7 +6,7 @@ const maxPosts = 5;
 const startMarker = '<!-- BLOG-POST-LIST:START -->';
 const endMarker = '<!-- BLOG-POST-LIST:END -->';
 
-const formatDate = (value) => new Intl.DateTimeFormat('id-ID', {
+const formatDate = (value) => new Intl.DateTimeFormat('en-US', {
   day: 'numeric',
   month: 'long',
   year: 'numeric',

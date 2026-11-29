@@ -19,27 +19,27 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
   />
 </a>
 
-### Produk yang Saya Bangun
+### Products I Build
 
-> 💹 **[Kapitara](https://kapitara.web.id)** · Riset saham Indonesia—pantau IHSG, screening kuantitatif, valuasi DCF, dan jadwal IPO.
+> 💹 **[Kapitara](https://kapitara.web.id)** · An Indonesian stock research platform for tracking the IDX Composite, quantitative screening, DCF valuation, and IPO schedules.
 
-> 📝 **[Lembar](https://www.lembar.biz.id/)** · Ruang kerja Markdown untuk catatan, daftar tugas, sinkronisasi cloud, dan bacaan open-source.
+> 📝 **[Lembar](https://www.lembar.biz.id/)** · A Markdown workspace for notes, task lists, cloud sync, and open-source reading.
 
-> 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · Suite 20 alat PDF untuk edit, gabung, dan konversi dokumen—tanpa login, iklan, atau batas file.
+> 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · A suite of 20 PDF tools to edit, merge, and convert documents—without logins, ads, or file limits.
 
-> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Pemantau gempa Indonesia real-time dari data BMKG, prakiraan cuaca, dan informasi kebencanaan.
+> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · A real-time Indonesian earthquake monitor powered by BMKG data, weather forecasts, and disaster information.
 
-### Artikel Terbaru
+### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [Near miss: the bill-paying agent that would have read "I can't see the ledger" as "nothing paid today"](https://ndav.my.id/posts/near-miss-the-bill-paying-agent-that-would-have-read-i-cant-see-the-ledger-as-nothing-paid) · *Swift Bot Labs (Open-Source) · 29 November 2026*
-- [Deterministic Chart Animation in the Browser: Let the Frame Index Be Your Clock](https://ndav.my.id/posts/deterministic-chart-animation-in-the-browser-let-the-frame-index-be-your-clock) · *YananLee (Open-Source) · 29 November 2026*
-- [15 Developer Tools That Feel Illegal to Know (But Are Free to Use) 🚀](https://ndav.my.id/posts/15-developer-tools-that-feel-illegal-to-know-but-are-free-to-use) · *Nandhini V (Open-Source) · 29 November 2026*
-- [Why Prompt Caching Changes Your Real LLM API Bill (GPT-4o vs Claude vs Gemini vs DeepSeek)](https://ndav.my.id/posts/why-prompt-caching-changes-your-real-llm-api-bill-gpt-4o-vs-claude-vs-gemini-vs-deepseek) · *黃彥鈞 (Open-Source) · 29 November 2026*
-- [Why Most AI Chrome Extensions Ask for Too Many Permissions — and How I Built a 25 KB activeTab-Only Clipper](https://ndav.my.id/posts/why-most-ai-chrome-extensions-ask-for-too-many-permissions-and-how-i-built-a-25-kb-activet) · *Ethan Davis (Open-Source) · 29 November 2026*
+- [Deterministic Chart Animation in the Browser: Let the Frame Index Be Your Clock](https://ndav.my.id/posts/deterministic-chart-animation-in-the-browser-let-the-frame-index-be-your-clock) · *YananLee (Open-Source) · November 29, 2026*
+- [15 Developer Tools That Feel Illegal to Know (But Are Free to Use) 🚀](https://ndav.my.id/posts/15-developer-tools-that-feel-illegal-to-know-but-are-free-to-use) · *Nandhini V (Open-Source) · November 29, 2026*
+- [Why Prompt Caching Changes Your Real LLM API Bill (GPT-4o vs Claude vs Gemini vs DeepSeek)](https://ndav.my.id/posts/why-prompt-caching-changes-your-real-llm-api-bill-gpt-4o-vs-claude-vs-gemini-vs-deepseek) · *黃彥鈞 (Open-Source) · November 29, 2026*
+- [Why Most AI Chrome Extensions Ask for Too Many Permissions — and How I Built a 25 KB activeTab-Only Clipper](https://ndav.my.id/posts/why-most-ai-chrome-extensions-ask-for-too-many-permissions-and-how-i-built-a-25-kb-activet) · *Ethan Davis (Open-Source) · November 29, 2026*
+- [How We Built a Multi-Tenant Invoicing & Inventory SaaS on Next.js 15, Cloudflare Workers & D1](https://ndav.my.id/posts/how-we-built-a-multi-tenant-invoicing-inventory-saas-on-nextjs-15-cloudflare-workers-d1) · *Growi SEO (Open-Source) · November 29, 2026*
 <!-- BLOG-POST-LIST:END -->
 
-[Lihat semua artikel →](https://ndav.my.id/posts)
+[View all articles →](https://ndav.my.id/posts)
 
 
 <details>
