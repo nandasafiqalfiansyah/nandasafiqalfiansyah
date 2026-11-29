@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Fetch the current RSS entries
+      - name: Fetch the current entries from the Posts API
         run: node .github/scripts/update-recent-posts.mjs
 
       - name: Commit changes when the feed has changed

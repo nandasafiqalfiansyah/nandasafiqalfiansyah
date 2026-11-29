@@ -1,25 +1,10 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
-const feedUrl = 'https://ndav.my.id/rss.xml';
+const postsApiUrl = 'https://ndav.my.id/api/v1/posts';
 const readmePath = 'README.md';
 const maxPosts = 5;
 const startMarker = '<!-- BLOG-POST-LIST:START -->';
 const endMarker = '<!-- BLOG-POST-LIST:END -->';
-
-const decodeXml = (value = '') => value
-  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-  .replace(/&amp;/g, '&')
-  .replace(/&lt;/g, '<')
-  .replace(/&gt;/g, '>')
-  .replace(/&quot;/g, '"')
-  .replace(/&#39;/g, "'")
-  .replace(/\s+/g, ' ')
-  .trim();
-
-const getTag = (xml, tag) => {
-  const match = xml.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, 'i'));
-  return decodeXml(match?.[1]);
-};
 
 const formatDate = (value) => new Intl.DateTimeFormat('id-ID', {
   day: 'numeric',
@@ -30,27 +15,34 @@ const formatDate = (value) => new Intl.DateTimeFormat('id-ID', {
 
 const markdownEscape = (value) => value.replace(/[\[\]]/g, '\\$&');
 
-const response = await fetch(feedUrl, {
+const response = await fetch(postsApiUrl, {
   headers: { 'user-agent': 'nandasafiqalfiansyah-profile-readme-updater' },
 });
 
 if (!response.ok) {
-  throw new Error(`RSS request failed: ${response.status} ${response.statusText}`);
+  throw new Error(`Posts API request failed: ${response.status} ${response.statusText}`);
 }
 
-const rss = await response.text();
-const posts = [...rss.matchAll(/<item>([\s\S]*?)<\/item>/gi)]
+const data = await response.json();
+
+if (!Array.isArray(data)) {
+  throw new Error('Posts API returned an unexpected response shape.');
+}
+
+const posts = data
+  .filter((post) => post?.published !== false)
+  .filter((post) => post?.title && post?.slug && post?.publishedAt)
+  .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
   .slice(0, maxPosts)
-  .map(([, item]) => ({
-    title: getTag(item, 'title'),
-    link: getTag(item, 'link'),
-    author: getTag(item, 'dc:creator') || 'Nanda Safiq Alfiansyah',
-    date: getTag(item, 'pubDate'),
-  }))
-  .filter(({ title, link, date }) => title && /^https:\/\/ndav\.my\.id\//.test(link) && date);
+  .map((post) => ({
+    title: String(post.title).trim(),
+    link: `https://ndav.my.id/posts/${encodeURIComponent(post.slug)}`,
+    author: String(post.author || 'Nanda Safiq Alfiansyah').trim(),
+    date: String(post.publishedAt),
+  }));
 
 if (posts.length === 0) {
-  throw new Error('No valid posts found in RSS feed.');
+  throw new Error('No valid posts found in Posts API.');
 }
 
 const list = posts

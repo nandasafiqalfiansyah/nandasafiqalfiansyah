@@ -30,12 +30,15 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 > 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Pemantau gempa Indonesia real-time dari data BMKG, prakiraan cuaca, dan informasi kebencanaan.
 
 ### Artikel Terbaru
+
+Daftar ini diperbarui otomatis dari [Posts API](https://ndav.my.id/api/v1/posts).
+
 <!-- BLOG-POST-LIST:START -->
-- [How to Build and Extract Interactive AcroForm PDFs Locally in the Browser with pdf-lib and pdf.js](https://ndav.my.id/posts/how-to-build-and-extract-interactive-acroform-pdfs-locally-in-the-browser-with-pdf-lib-and) · *Ezra Winslow (Open-Source) · 29 November 2026*
-- [A Distributed Lock Is Just a UNIQUE Constraint](https://ndav.my.id/posts/a-distributed-lock-is-just-a-unique-constraint) · *Rishi Kant Rana (Open-Source) · 29 November 2026*
-- [I built a 3,000-pair Terraform error-fix dataset — and every fix is machine-verified](https://ndav.my.id/posts/i-built-a-3000-pair-terraform-error-fix-dataset-and-every-fix-is-machine-verified) · *Naufal (Open-Source) · 29 November 2026*
-- [How to Build a ATP Tennis Tournament Tracker with Sportmicro](https://ndav.my.id/posts/how-to-build-a-atp-tennis-tournament-tracker-with-sportmicro) · *Miheve (Open-Source) · 29 November 2026*
-- [Building a Sports Odds MCP Server with Sportmicro API](https://ndav.my.id/posts/building-a-sports-odds-mcp-server-with-sportmicro-api) · *Miheve (Open-Source) · 29 November 2026*
+- [Near miss: the bill-paying agent that would have read "I can't see the ledger" as "nothing paid today"](https://ndav.my.id/posts/near-miss-the-bill-paying-agent-that-would-have-read-i-cant-see-the-ledger-as-nothing-paid) · *Swift Bot Labs (Open-Source) · 29 November 2026*
+- [Deterministic Chart Animation in the Browser: Let the Frame Index Be Your Clock](https://ndav.my.id/posts/deterministic-chart-animation-in-the-browser-let-the-frame-index-be-your-clock) · *YananLee (Open-Source) · 29 November 2026*
+- [15 Developer Tools That Feel Illegal to Know (But Are Free to Use) 🚀](https://ndav.my.id/posts/15-developer-tools-that-feel-illegal-to-know-but-are-free-to-use) · *Nandhini V (Open-Source) · 29 November 2026*
+- [Why Prompt Caching Changes Your Real LLM API Bill (GPT-4o vs Claude vs Gemini vs DeepSeek)](https://ndav.my.id/posts/why-prompt-caching-changes-your-real-llm-api-bill-gpt-4o-vs-claude-vs-gemini-vs-deepseek) · *黃彥鈞 (Open-Source) · 29 November 2026*
+- [Why Most AI Chrome Extensions Ask for Too Many Permissions — and How I Built a 25 KB activeTab-Only Clipper](https://ndav.my.id/posts/why-most-ai-chrome-extensions-ask-for-too-many-permissions-and-how-i-built-a-25-kb-activet) · *Ethan Davis (Open-Source) · 29 November 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [Lihat semua artikel →](https://ndav.my.id/posts)
