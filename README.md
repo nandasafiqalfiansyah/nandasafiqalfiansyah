@@ -21,13 +21,13 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 
 ### Products I Build
 
-> 💹 **[Kapitara](https://kapitara.web.id)** · An Indonesian stock research platform for tracking the IDX Composite, quantitative screening, DCF valuation, and IPO schedules.
+> 💹 **[Kapitara](https://kapitara.web.id)** · Indonesian stock research and valuation tools.
 
-> 📝 **[Lembar](https://www.lembar.biz.id/)** · A Markdown workspace for notes, task lists, cloud sync, and open-source reading.
+> 📝 **[Lembar](https://www.lembar.biz.id/)** · A Markdown workspace for notes and tasks.
 
-> 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · A suite of 20 PDF tools to edit, merge, and convert documents—without logins, ads, or file limits.
+> 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · 20 private PDF tools, with no limits.
 
-> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · A real-time Indonesian earthquake monitor powered by BMKG data, weather forecasts, and disaster information.
+> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake monitoring from BMKG.
 
 ### Latest Articles
 
