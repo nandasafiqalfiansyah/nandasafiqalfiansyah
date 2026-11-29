@@ -28,9 +28,6 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 > 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Pemantau gempa Indonesia real-time dari data BMKG, prakiraan cuaca, dan informasi kebencanaan.
 
 ### Artikel Terbaru
-
-Tulisan terbaru dari [ndav.my.id/posts](https://ndav.my.id/posts). Daftar ini diperbarui otomatis dari [RSS](https://ndav.my.id/rss.xml).
-
 <!-- BLOG-POST-LIST:START -->
 - [How to Build and Extract Interactive AcroForm PDFs Locally in the Browser with pdf-lib and pdf.js](https://ndav.my.id/posts/how-to-build-and-extract-interactive-acroform-pdfs-locally-in-the-browser-with-pdf-lib-and) · *Ezra Winslow (Open-Source) · 29 November 2026*
 - [A Distributed Lock Is Just a UNIQUE Constraint](https://ndav.my.id/posts/a-distributed-lock-is-just-a-unique-constraint) · *Rishi Kant Rana (Open-Source) · 29 November 2026*
@@ -50,10 +47,6 @@ Tulisan terbaru dari [ndav.my.id/posts](https://ndav.my.id/posts). Daftar ini di
   <img height="180em" alt="Nanda's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nandasafiqalfiansyah&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   <img height="180em" alt="Nanda's top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandasafiqalfiansyah&layout=compact&langs_count=8&theme=algolia"/>
 </a>
-</p>
-
-<p align="center">
-  <img alt="Nanda's GitHub streak" src="https://streak-stats.demolab.com?user=nandasafiqalfiansyah&theme=algolia&hide_border=true" />
 </p>
 
 <p align="center">
