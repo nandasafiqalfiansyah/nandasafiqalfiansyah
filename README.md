@@ -32,11 +32,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [How We Built a Multi-Tenant Invoicing & Inventory SaaS on Next.js 15, Cloudflare Workers & D1](https://ndav.my.id/posts/how-we-built-a-multi-tenant-invoicing-inventory-saas-on-nextjs-15-cloudflare-workers-d1) · *Growi SEO (Open-Source) · November 29, 2026*
-- [Building a Zero-Dependency Client Codebase Auditor & 3-Page Native PDF Generator in TypeScript (CLI + Official MCP Server)](https://ndav.my.id/posts/building-a-zero-dependency-client-codebase-auditor-3-page-native-pdf-generator-in-typescri) · *danielneuron (Open-Source) · November 29, 2026*
-- [15 Developer Tools That Feel Illegal to Know (But Are Free to Use) 🚀](https://ndav.my.id/posts/15-developer-tools-that-feel-illegal-to-know-but-are-free-to-use) · *Nandhini V (Open-Source) · November 29, 2026*
-- [Building Location-Aware Booking: A Practical Guide to Search, Availability, and Reliable Reservations](https://ndav.my.id/posts/building-location-aware-booking-a-practical-guide-to-search-availability-and-reliable-rese) · *GoNightVN (Open-Source) · November 29, 2026*
-- [LAHORE · A City of Stories: I put a whole city on a tiny planet in the browser"](https://ndav.my.id/posts/lahore-a-city-of-stories-i-put-a-whole-city-on-a-tiny-planet-in-the-browser) · *abdullah haroon (Open-Source) · November 29, 2026*
+- [You can't keep gulab jamun in stock: modelling made-to-order products in an online store](https://ndav.my.id/posts/you-cant-keep-gulab-jamun-in-stock-modelling-made-to-order-products-in-an-online-store) · *Ahmad Hassan (Open-Source) · December 1, 2026*
+- [I made every ?lang=en page self-canonical. 90% of my impressions landed there](https://ndav.my.id/posts/i-made-every-langen-page-self-canonical-90-of-my-impressions-landed-there) · *Cody Wang (Open-Source) · December 1, 2026*
+- [Next.js Response Injection: The Bug Behind CVE-2026-119348](https://ndav.my.id/posts/nextjs-response-injection-the-bug-behind-cve-2026-119348) · *Parsa J (Open-Source) · December 1, 2026*
+- [I built an Android app that teaches you to find exoplanets. Here's everything that broke.](https://ndav.my.id/posts/i-built-an-android-app-that-teaches-you-to-find-exoplanets-heres-everything-that-broke) · *Wimoron (Open-Source) · December 1, 2026*
+- [Building a readable layer over a state real-estate regulator's portal](https://ndav.my.id/posts/building-a-readable-layer-over-a-state-real-estate-regulators-portal) · *Aman Sardana (Open-Source) · December 1, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
