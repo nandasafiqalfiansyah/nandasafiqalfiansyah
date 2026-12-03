@@ -32,11 +32,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [You can't keep gulab jamun in stock: modelling made-to-order products in an online store](https://ndav.my.id/posts/you-cant-keep-gulab-jamun-in-stock-modelling-made-to-order-products-in-an-online-store) · *Ahmad Hassan (Open-Source) · December 1, 2026*
-- [I made every ?lang=en page self-canonical. 90% of my impressions landed there](https://ndav.my.id/posts/i-made-every-langen-page-self-canonical-90-of-my-impressions-landed-there) · *Cody Wang (Open-Source) · December 1, 2026*
-- [Next.js Response Injection: The Bug Behind CVE-2026-119348](https://ndav.my.id/posts/nextjs-response-injection-the-bug-behind-cve-2026-119348) · *Parsa J (Open-Source) · December 1, 2026*
-- [I built an Android app that teaches you to find exoplanets. Here's everything that broke.](https://ndav.my.id/posts/i-built-an-android-app-that-teaches-you-to-find-exoplanets-heres-everything-that-broke) · *Wimoron (Open-Source) · December 1, 2026*
-- [Building a readable layer over a state real-estate regulator's portal](https://ndav.my.id/posts/building-a-readable-layer-over-a-state-real-estate-regulators-portal) · *Aman Sardana (Open-Source) · December 1, 2026*
+- [Voice Profile Onboarding — replace a signup form with a two-minute voice chat, and cut its cost by 70%](https://ndav.my.id/posts/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-co) · *Gustavo Sanchez (Open-Source) · December 2, 2026*
+- [Designing a Zero-Drift Cashback Wallet with PostgreSQL Ledger-First RPCs and RLS](https://ndav.my.id/posts/designing-a-zero-drift-cashback-wallet-with-postgresql-ledger-first-rpcs-and-rls) · *Bao Bui (Open-Source) · December 2, 2026*
+- [How to Verify Real OpenAI & Perplexity Crawlers vs. Spoofed User-Agents (Zero-Dependency TypeScript CIDR Guide)](https://ndav.my.id/posts/how-to-verify-real-openai-perplexity-crawlers-vs-spoofed-user-agents-zero-dependency-types) · *Bao Bui (Open-Source) · December 2, 2026*
+- [Calculating Blum Tandem 563H Drawer Box Clearances, Blind Dado Pockets, and 45 CNC Dogbones in TypeScript](https://ndav.my.id/posts/calculating-blum-tandem-563h-drawer-box-clearances-blind-dado-pockets-and-45-cnc-dogbones-) · *CutPath CAD (Open-Source) · December 2, 2026*
+- [Sealing notes until their day: a no-login Advent calendar on Cloudflare Workers and D1](https://ndav.my.id/posts/sealing-notes-until-their-day-a-no-login-advent-calendar-on-cloudflare-workers-and-d1) · *秀秀 (Open-Source) · December 2, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
