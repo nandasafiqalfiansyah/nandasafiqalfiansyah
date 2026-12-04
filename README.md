@@ -32,11 +32,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [Voice Profile Onboarding — replace a signup form with a two-minute voice chat, and cut its cost by 70%](https://ndav.my.id/posts/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-co) · *Gustavo Sanchez (Open-Source) · December 2, 2026*
-- [Designing a Zero-Drift Cashback Wallet with PostgreSQL Ledger-First RPCs and RLS](https://ndav.my.id/posts/designing-a-zero-drift-cashback-wallet-with-postgresql-ledger-first-rpcs-and-rls) · *Bao Bui (Open-Source) · December 2, 2026*
-- [How to Verify Real OpenAI & Perplexity Crawlers vs. Spoofed User-Agents (Zero-Dependency TypeScript CIDR Guide)](https://ndav.my.id/posts/how-to-verify-real-openai-perplexity-crawlers-vs-spoofed-user-agents-zero-dependency-types) · *Bao Bui (Open-Source) · December 2, 2026*
-- [Calculating Blum Tandem 563H Drawer Box Clearances, Blind Dado Pockets, and 45 CNC Dogbones in TypeScript](https://ndav.my.id/posts/calculating-blum-tandem-563h-drawer-box-clearances-blind-dado-pockets-and-45-cnc-dogbones-) · *CutPath CAD (Open-Source) · December 2, 2026*
-- [Sealing notes until their day: a no-login Advent calendar on Cloudflare Workers and D1](https://ndav.my.id/posts/sealing-notes-until-their-day-a-no-login-advent-calendar-on-cloudflare-workers-and-d1) · *秀秀 (Open-Source) · December 2, 2026*
+- [How I check every number on a compound interest calculator](https://ndav.my.id/posts/how-i-check-every-number-on-a-compound-interest-calculator) · *KalkNest (Open-Source) · December 4, 2026*
+- [Building a Fast‑Updating Blog CMS with Next.js 14, Prisma, Drafts, ISR, and revalidatePath](https://ndav.my.id/posts/building-a-fastupdating-blog-cms-with-nextjs-14-prisma-drafts-isr-and-revalidatepath) · *the bomber (Open-Source) · December 4, 2026*
+- [How Do You Build a Browser Calling Desk for a 10-SIM GSM Gateway with Asterisk and Next.js?](https://ndav.my.id/posts/how-do-you-build-a-browser-calling-desk-for-a-10-sim-gsm-gateway-with-asterisk-and-nextjs) · *Muhammad Afzal Kalwar (Open-Source) · December 3, 2026*
+- [I Added a Battle Mode to ModelDex — Let AI Models Fight!](https://ndav.my.id/posts/i-added-a-battle-mode-to-modeldex-let-ai-models-fight) · *Mohamed Ismail (Open-Source) · December 3, 2026*
+- [JSON-LD in Next.js 16 App Router: SoftwareApplication, FAQPage, and 3 traps I tested](https://ndav.my.id/posts/json-ld-in-nextjs-16-app-router-softwareapplication-faqpage-and-3-traps-i-tested) · *Nando Septian Husni (Open-Source) · December 3, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
