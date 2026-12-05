@@ -32,11 +32,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [How I check every number on a compound interest calculator](https://ndav.my.id/posts/how-i-check-every-number-on-a-compound-interest-calculator) · *KalkNest (Open-Source) · December 4, 2026*
-- [Building a Fast‑Updating Blog CMS with Next.js 14, Prisma, Drafts, ISR, and revalidatePath](https://ndav.my.id/posts/building-a-fastupdating-blog-cms-with-nextjs-14-prisma-drafts-isr-and-revalidatepath) · *the bomber (Open-Source) · December 4, 2026*
-- [How Do You Build a Browser Calling Desk for a 10-SIM GSM Gateway with Asterisk and Next.js?](https://ndav.my.id/posts/how-do-you-build-a-browser-calling-desk-for-a-10-sim-gsm-gateway-with-asterisk-and-nextjs) · *Muhammad Afzal Kalwar (Open-Source) · December 3, 2026*
-- [I Added a Battle Mode to ModelDex — Let AI Models Fight!](https://ndav.my.id/posts/i-added-a-battle-mode-to-modeldex-let-ai-models-fight) · *Mohamed Ismail (Open-Source) · December 3, 2026*
-- [JSON-LD in Next.js 16 App Router: SoftwareApplication, FAQPage, and 3 traps I tested](https://ndav.my.id/posts/json-ld-in-nextjs-16-app-router-softwareapplication-faqpage-and-3-traps-i-tested) · *Nando Septian Husni (Open-Source) · December 3, 2026*
+- [Distinguishing Next.js 16 caches with responses and origin request counts](https://ndav.my.id/posts/distinguishing-nextjs-16-caches-with-responses-and-origin-request-counts) · *hiro@ (Open-Source) · December 5, 2026*
+- [A Successful Tool Call Can Still Miss the UI Deadline](https://ndav.my.id/posts/a-successful-tool-call-can-still-miss-the-ui-deadline) · *Raju Dandigam (Open-Source) · December 5, 2026*
+- [Creating an Editorial Dark-Mode Portfolio with Tailwind CSS and Next.js](https://ndav.my.id/posts/creating-an-editorial-dark-mode-portfolio-with-tailwind-css-and-nextjs) · *Khoa Nguyen (yunkhngn) (Open-Source) · December 5, 2026*
+- [Eliminating Floating-Point & Carry-Over Bugs in Browser-Local Engineering Converters with TypeScript](https://ndav.my.id/posts/eliminating-floating-point-carry-over-bugs-in-browser-local-engineering-converters-with-ty) · *Lifevor (Open-Source) · December 5, 2026*
+- [I shipped a production reception agent that scored 270/270 in evals — what actually broke](https://ndav.my.id/posts/i-shipped-a-production-reception-agent-that-scored-270270-in-evals-what-actually-broke) · *Osama Malik (Open-Source) · December 5, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
