@@ -24,7 +24,6 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
   <a href="https://www.bmkg.go.id/" target="_blank" rel="noreferrer">
     <img src="https://nowcasting.bmkg.go.id/bs/logo-bmkg.png" height="50" alt="BMKG" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.cloudeka.id/" target="_blank" rel="noreferrer">
     <img src="https://www.cloudeka.id/wp-content/uploads/2026/04/cropped-Logo-1.png" height="50" alt="Cloudeka" />
   </a>
