@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [Distinguishing Next.js 16 caches with responses and origin request counts](https://ndav.my.id/posts/distinguishing-nextjs-16-caches-with-responses-and-origin-request-counts) · *hiro@ (Open-Source) · December 5, 2026*
-- [A Successful Tool Call Can Still Miss the UI Deadline](https://ndav.my.id/posts/a-successful-tool-call-can-still-miss-the-ui-deadline) · *Raju Dandigam (Open-Source) · December 5, 2026*
-- [Creating an Editorial Dark-Mode Portfolio with Tailwind CSS and Next.js](https://ndav.my.id/posts/creating-an-editorial-dark-mode-portfolio-with-tailwind-css-and-nextjs) · *Khoa Nguyen (yunkhngn) (Open-Source) · December 5, 2026*
-- [Eliminating Floating-Point & Carry-Over Bugs in Browser-Local Engineering Converters with TypeScript](https://ndav.my.id/posts/eliminating-floating-point-carry-over-bugs-in-browser-local-engineering-converters-with-ty) · *Lifevor (Open-Source) · December 5, 2026*
-- [I shipped a production reception agent that scored 270/270 in evals — what actually broke](https://ndav.my.id/posts/i-shipped-a-production-reception-agent-that-scored-270270-in-evals-what-actually-broke) · *Osama Malik (Open-Source) · December 5, 2026*
+- [A nextjs-mf alternative for the Next.js App Router](https://ndav.my.id/posts/a-nextjs-mf-alternative-for-the-nextjs-app-router) · *Tariq Khan (Open-Source) · December 6, 2026*
+- [Beyond the Browser: Engineering an Anime-Inspired Web Experience (Part 1/4)](https://ndav.my.id/posts/beyond-the-browser-engineering-an-anime-inspired-web-experience-part-14) · *Arteja Grier (Open-Source) · December 6, 2026*
+- [The booking was saved, but the customer saw an error: email after commit in Next.js](https://ndav.my.id/posts/the-booking-was-saved-but-the-customer-saw-an-error-email-after-commit-in-nextjs) · *German Fischer (Open-Source) · December 6, 2026*
+- [A remote just redeployed. What should the App Router hydrate?](https://ndav.my.id/posts/a-remote-just-redeployed-what-should-the-app-router-hydrate) · *Tariq Khan (Open-Source) · December 6, 2026*
+- [Module Federation in Next.js 16 after nextjs-mf](https://ndav.my.id/posts/module-federation-in-nextjs-16-after-nextjs-mf) · *Tariq Khan (Open-Source) · December 6, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
