@@ -27,7 +27,7 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 
 > 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · 20 private PDF tools, with no limits.
 
-> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake monitoring from BMKG.
+> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake and weather monitoring no limits..
 
 ### Latest Articles
 
