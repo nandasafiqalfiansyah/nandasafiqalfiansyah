@@ -19,14 +19,25 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
   />
 </a>
 
+### Sponsors
+<p>
+  <a href="https://www.bmkg.go.id/" target="_blank" rel="noreferrer">
+    <img src="https://nowcasting.bmkg.go.id/bs/logo-bmkg.png" height="50" alt="BMKG" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.cloudeka.id/" target="_blank" rel="noreferrer">
+    <img src="https://www.cloudeka.id/wp-content/uploads/2026/04/cropped-Logo-1.png" height="50" alt="Cloudeka" />
+  </a>
+</p>
+
 ### Products I Build
 
 > 💹 **[Kapitara](https://kapitara.web.id)** · Indonesian stock research and valuation tools.
-
+> 
 > 📝 **[Lembar](https://www.lembar.biz.id/)** · A Markdown workspace for notes and tasks.
-
+> 
 > 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · 20 private PDF tools, with no limits.
-
+> 
 > 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake and weather monitoring no limits..
 
 ### Latest Articles
@@ -47,8 +58,8 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 <br/>
 <p align="center">
 <a href="https://github.com/nandasafiqalfiansyah">
-  <img height="180em" alt="Nanda's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nandasafiqalfiansyah&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" alt="Nanda's top programming languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandasafiqalfiansyah&layout=compact&langs_count=8&theme=algolia"/>
+  <img alt="Nanda's GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nandasafiqalfiansyah&theme=github_dark"/>
+  <img alt="Nanda's repositories by programming language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nandasafiqalfiansyah&theme=github_dark"/>
 </a>
 </p>
 
