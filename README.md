@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [Googlebot spent half its crawl on Next.js ?_rsc files. Here is the two-line fix](https://ndav.my.id/posts/googlebot-spent-half-its-crawl-on-nextjs-rsc-files-here-is-the-two-line-fix) · *abdelbasset jamali (Open-Source) · December 7, 2026*
-- [Building 天机 (Tianji): An AI-Powered Chinese Metaphysics Web App on AWS Amplify](https://ndav.my.id/posts/building-tianji-an-ai-powered-chinese-metaphysics-web-app-on-aws-amplify) · *文生 张 (Open-Source) · December 7, 2026*
-- [Next.js 16 upgrade checklist: 10 changes that break real projects (tested on 16.5)](https://ndav.my.id/posts/nextjs-16-upgrade-checklist-10-changes-that-break-real-projects-tested-on-165) · *Nando Septian Husni (Open-Source) · December 7, 2026*
-- [A nextjs-mf alternative for the Next.js App Router](https://ndav.my.id/posts/a-nextjs-mf-alternative-for-the-nextjs-app-router) · *Tariq Khan (Open-Source) · December 6, 2026*
-- [Beyond the Browser: Engineering an Anime-Inspired Web Experience (Part 1/4)](https://ndav.my.id/posts/beyond-the-browser-engineering-an-anime-inspired-web-experience-part-14) · *Arteja Grier (Open-Source) · December 6, 2026*
+- [Why We Cut Our Next.js Sitemap by 83% (12,655 2,077 URLs) and Caught an "http" Regex Letting SEO Spammers In](https://ndav.my.id/posts/why-we-cut-our-nextjs-sitemap-by-83-12655-2077-urls-and-caught-an-http-regex-letting-seo-s) · *Benjian Dai (Open-Source) · December 8, 2026*
+- [Module Federation with Next.js 16 App Router: What Actually Works](https://ndav.my.id/posts/module-federation-with-nextjs-16-app-router-what-actually-works) · *Advanced Frontend Architecture (Open-Source) · December 8, 2026*
+- [How to let ChatGPT, Claude and Gemini crawl your Next.js site (robots.ts)](https://ndav.my.id/posts/how-to-let-chatgpt-claude-and-gemini-crawl-your-nextjs-site-robotsts) · *Sahil Kumar (Open-Source) · December 8, 2026*
+- [Real Postgres in the Browser: How I Built QueryQuest with PGlite and No App Server](https://ndav.my.id/posts/real-postgres-in-the-browser-how-i-built-queryquest-with-pglite-and-no-app-server) · *Sachin Shah (Open-Source) · December 8, 2026*
+- [Stripe Webhooks in Next.js: Fix Duplicates & Retries](https://ndav.my.id/posts/stripe-webhooks-in-nextjs-fix-duplicates-retries) · *Muhammad Mustafa (Open-Source) · December 8, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
