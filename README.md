@@ -31,7 +31,7 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 
 ### Products I Build
 
-> 💹 **[Kapitara](https://kapitara.web.id)** · Indonesian stock research and valuation tools.
+> 💹 **[Kapitara](https://kapitara.web.id)** · Multi-Market Research Terminal stock research and valuation tools.
 > 
 > 📝 **[Lembar](https://www.lembar.biz.id/)** · A Markdown workspace for notes and tasks.
 > 
