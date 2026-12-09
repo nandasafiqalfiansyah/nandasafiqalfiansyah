@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Implement Rate Limiting in NestJS with Redis: A Practical Step-by-Step Guide](https://ndav.my.id/posts/how-to-implement-rate-limiting-in-nestjs-with-redis-a-practical-step-by-step-guide) · *Jay Patel (Open-Source) · December 9, 2026*
+- [Next.js Server Actions Subscription Bombing: Stopping curl_cffi (Chrome/134.0.0.0) Bots Beyond Turnstile](https://ndav.my.id/posts/nextjs-server-actions-subscription-bombing-stopping-curl-cffi-chrome134000-bots-beyond-tur) · *Naditu (Open-Source) · December 9, 2026*
 - [Why We Cut Our Next.js Sitemap by 83% (12,655 2,077 URLs) and Caught an "http" Regex Letting SEO Spammers In](https://ndav.my.id/posts/why-we-cut-our-nextjs-sitemap-by-83-12655-2077-urls-and-caught-an-http-regex-letting-seo-s) · *Benjian Dai (Open-Source) · December 8, 2026*
 - [Module Federation with Next.js 16 App Router: What Actually Works](https://ndav.my.id/posts/module-federation-with-nextjs-16-app-router-what-actually-works) · *Advanced Frontend Architecture (Open-Source) · December 8, 2026*
 - [How to let ChatGPT, Claude and Gemini crawl your Next.js site (robots.ts)](https://ndav.my.id/posts/how-to-let-chatgpt-claude-and-gemini-crawl-your-nextjs-site-robotsts) · *Sahil Kumar (Open-Source) · December 8, 2026*
-- [Real Postgres in the Browser: How I Built QueryQuest with PGlite and No App Server](https://ndav.my.id/posts/real-postgres-in-the-browser-how-i-built-queryquest-with-pglite-and-no-app-server) · *Sachin Shah (Open-Source) · December 8, 2026*
-- [Stripe Webhooks in Next.js: Fix Duplicates & Retries](https://ndav.my.id/posts/stripe-webhooks-in-nextjs-fix-duplicates-retries) · *Muhammad Mustafa (Open-Source) · December 8, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
