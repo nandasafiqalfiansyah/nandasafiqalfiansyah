@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [My Next.js site went from 55 to 100 on mobile PageSpeed. Every fix, in the order that actually mattered.](https://ndav.my.id/posts/my-nextjs-site-went-from-55-to-100-on-mobile-pagespeed-every-fix-in-the-order-that-actuall) · *Rajan Nishad (Open-Source) · December 11, 2026*
 - [I ran a missing-auth scanner on OWASP Juice Shop and crAPI. Here's what it caught and missed](https://ndav.my.id/posts/i-ran-a-missing-auth-scanner-on-owasp-juice-shop-and-crapi-heres-what-it-caught-and-missed) · *Manh Nguyen Viet (Open-Source) · December 10, 2026*
 - [Fix the message before the markup: rebuilding a marketing site in Next.js for conversions](https://ndav.my.id/posts/fix-the-message-before-the-markup-rebuilding-a-marketing-site-in-nextjs-for-conversions) · *Ahmad Hassan (Open-Source) · December 10, 2026*
 - [AI Crawlers & robots.txt in 2026: Allow Search Citations, Opt Out of Training (Next.js Guide)](https://ndav.my.id/posts/ai-crawlers-robotstxt-in-2026-allow-search-citations-opt-out-of-training-nextjs-guide) · *laimj (Open-Source) · December 10, 2026*
 - [How I Built a Pure Client-Side Homebrewing ABV & Refractometer Gravity Engine in Next.js + TypeScript](https://ndav.my.id/posts/how-i-built-a-pure-client-side-homebrewing-abv-refractometer-gravity-engine-in-nextjs-type) · *八哥 (Open-Source) · December 10, 2026*
-- [I wanted Vercel's workflow on my own server. Here is what I got](https://ndav.my.id/posts/i-wanted-vercels-workflow-on-my-own-server-here-is-what-i-got) · *GDS K S (Open-Source) · December 10, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
