@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Why Flat 'Excessive Mess' Fines Fail Airbnb AirCover Claims (and How We Modeled Itemized ACV Depreciation in TypeScript)](https://ndav.my.id/posts/why-flat-excessive-mess-fines-fail-airbnb-aircover-claims-and-how-we-modeled-itemized-acv-) · *ijuaner (Open-Source) · December 12, 2026*
 - [My Next.js site went from 55 to 100 on mobile PageSpeed. Every fix, in the order that actually mattered.](https://ndav.my.id/posts/my-nextjs-site-went-from-55-to-100-on-mobile-pagespeed-every-fix-in-the-order-that-actuall) · *Rajan Nishad (Open-Source) · December 11, 2026*
-- [I ran a missing-auth scanner on OWASP Juice Shop and crAPI. Here's what it caught and missed](https://ndav.my.id/posts/i-ran-a-missing-auth-scanner-on-owasp-juice-shop-and-crapi-heres-what-it-caught-and-missed) · *Manh Nguyen Viet (Open-Source) · December 10, 2026*
-- [Fix the message before the markup: rebuilding a marketing site in Next.js for conversions](https://ndav.my.id/posts/fix-the-message-before-the-markup-rebuilding-a-marketing-site-in-nextjs-for-conversions) · *Ahmad Hassan (Open-Source) · December 10, 2026*
-- [AI Crawlers & robots.txt in 2026: Allow Search Citations, Opt Out of Training (Next.js Guide)](https://ndav.my.id/posts/ai-crawlers-robotstxt-in-2026-allow-search-citations-opt-out-of-training-nextjs-guide) · *laimj (Open-Source) · December 10, 2026*
-- [How I Built a Pure Client-Side Homebrewing ABV & Refractometer Gravity Engine in Next.js + TypeScript](https://ndav.my.id/posts/how-i-built-a-pure-client-side-homebrewing-abv-refractometer-gravity-engine-in-nextjs-type) · *八哥 (Open-Source) · December 10, 2026*
+- [Safe file attachments in Next.js: check every S3 key a form submits](https://ndav.my.id/posts/safe-file-attachments-in-nextjs-check-every-s3-key-a-form-submits) · *dimah (Open-Source) · December 11, 2026*
+- [Profile pictures and logos on a public S3 bucket](https://ndav.my.id/posts/profile-pictures-and-logos-on-a-public-s3-bucket) · *dimah (Open-Source) · December 11, 2026*
+- [Storage quotas per user and plan for S3 uploads](https://ndav.my.id/posts/storage-quotas-per-user-and-plan-for-s3-uploads) · *dimah (Open-Source) · December 11, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
