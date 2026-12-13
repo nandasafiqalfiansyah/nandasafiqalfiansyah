@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [How I Turned a Single Google Sheet into a Next.js 15 Business Directory (With a Built-in Visual Theme Studio)](https://ndav.my.id/posts/how-i-turned-a-single-google-sheet-into-a-nextjs-15-business-directory-with-a-built-in-vis) · *Snauzkd (Open-Source) · December 13, 2026*
+- [Test the fetch options your static route actually sends](https://ndav.my.id/posts/test-the-fetch-options-your-static-route-actually-sends) · *Wayfind (Open-Source) · December 13, 2026*
 - [Why Flat 'Excessive Mess' Fines Fail Airbnb AirCover Claims (and How We Modeled Itemized ACV Depreciation in TypeScript)](https://ndav.my.id/posts/why-flat-excessive-mess-fines-fail-airbnb-aircover-claims-and-how-we-modeled-itemized-acv-) · *ijuaner (Open-Source) · December 12, 2026*
 - [My Next.js site went from 55 to 100 on mobile PageSpeed. Every fix, in the order that actually mattered.](https://ndav.my.id/posts/my-nextjs-site-went-from-55-to-100-on-mobile-pagespeed-every-fix-in-the-order-that-actuall) · *Rajan Nishad (Open-Source) · December 11, 2026*
 - [Safe file attachments in Next.js: check every S3 key a form submits](https://ndav.my.id/posts/safe-file-attachments-in-nextjs-check-every-s3-key-a-form-submits) · *dimah (Open-Source) · December 11, 2026*
-- [Profile pictures and logos on a public S3 bucket](https://ndav.my.id/posts/profile-pictures-and-logos-on-a-public-s3-bucket) · *dimah (Open-Source) · December 11, 2026*
-- [Storage quotas per user and plan for S3 uploads](https://ndav.my.id/posts/storage-quotas-per-user-and-plan-for-s3-uploads) · *dimah (Open-Source) · December 11, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
