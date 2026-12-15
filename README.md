@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [Why my mock test never shuffles the options (and how it explains every answer)](https://ndav.my.id/posts/why-my-mock-test-never-shuffles-the-options-and-how-it-explains-every-answer) · *Anjali M (Open-Source) · December 14, 2026*
-- [Vercel's official monorepo starter ships an open AI endpoint — your OpenAI bill becomes anyone's free chatbot](https://ndav.my.id/posts/vercels-official-monorepo-starter-ships-an-open-ai-endpoint-your-openai-bill-becomes-anyon) · *Hashpinx (Open-Source) · December 14, 2026*
-- [How I Turned a Single Google Sheet into a Next.js 15 Business Directory (With a Built-in Visual Theme Studio)](https://ndav.my.id/posts/how-i-turned-a-single-google-sheet-into-a-nextjs-15-business-directory-with-a-built-in-vis) · *Snauzkd (Open-Source) · December 13, 2026*
-- [Test the fetch options your static route actually sends](https://ndav.my.id/posts/test-the-fetch-options-your-static-route-actually-sends) · *Wayfind (Open-Source) · December 13, 2026*
-- [Why Flat 'Excessive Mess' Fines Fail Airbnb AirCover Claims (and How We Modeled Itemized ACV Depreciation in TypeScript)](https://ndav.my.id/posts/why-flat-excessive-mess-fines-fail-airbnb-aircover-claims-and-how-we-modeled-itemized-acv-) · *ijuaner (Open-Source) · December 12, 2026*
+- [How I Built MediaOps Studio with Cloudinary: Signed Uploads, Eager Transformations, and Verified Webhooks](https://ndav.my.id/posts/how-i-built-mediaops-studio-with-cloudinary-signed-uploads-eager-transformations-and-verif) · *Rayyan Shaheer (Open-Source) · December 15, 2026*
+- [Why AI-Generated Apps Are Shipping With Wide-Open Databases](https://ndav.my.id/posts/why-ai-generated-apps-are-shipping-with-wide-open-databases) · *Baselinr Sec (Open-Source) · December 15, 2026*
+- [Why Automated Scanners Miss Supabase RLS and Auth Bugs (Real Examples)](https://ndav.my.id/posts/why-automated-scanners-miss-supabase-rls-and-auth-bugs-real-examples) · *Baselinr Sec (Open-Source) · December 15, 2026*
+- [Our build kept dying at 285 seconds, so we split it into three steps](https://ndav.my.id/posts/our-build-kept-dying-at-285-seconds-so-we-split-it-into-three-steps) · *BestPick Journal (Open-Source) · December 15, 2026*
+- [UAE Payment Gateways: A Developer's Guide for Next.js, Shopify & WooCommerce](https://ndav.my.id/posts/uae-payment-gateways-a-developers-guide-for-nextjs-shopify-woocommerce) · *Waleed Shehzad Ali (Open-Source) · December 15, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
