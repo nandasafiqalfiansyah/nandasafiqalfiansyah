@@ -42,11 +42,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Add llms.txt and an AI-Aware robots.txt to Next.js in 25 Minutes (With a Test That Catches the Classic Mistake)](https://ndav.my.id/posts/add-llmstxt-and-an-ai-aware-robotstxt-to-nextjs-in-25-minutes-with-a-test-that-catches-the) · *Muhammad Ahmad (Open-Source) · December 16, 2026*
 - [How I Built MediaOps Studio with Cloudinary: Signed Uploads, Eager Transformations, and Verified Webhooks](https://ndav.my.id/posts/how-i-built-mediaops-studio-with-cloudinary-signed-uploads-eager-transformations-and-verif) · *Rayyan Shaheer (Open-Source) · December 15, 2026*
 - [Why AI-Generated Apps Are Shipping With Wide-Open Databases](https://ndav.my.id/posts/why-ai-generated-apps-are-shipping-with-wide-open-databases) · *Baselinr Sec (Open-Source) · December 15, 2026*
 - [Why Automated Scanners Miss Supabase RLS and Auth Bugs (Real Examples)](https://ndav.my.id/posts/why-automated-scanners-miss-supabase-rls-and-auth-bugs-real-examples) · *Baselinr Sec (Open-Source) · December 15, 2026*
 - [Our build kept dying at 285 seconds, so we split it into three steps](https://ndav.my.id/posts/our-build-kept-dying-at-285-seconds-so-we-split-it-into-three-steps) · *BestPick Journal (Open-Source) · December 15, 2026*
-- [UAE Payment Gateways: A Developer's Guide for Next.js, Shopify & WooCommerce](https://ndav.my.id/posts/uae-payment-gateways-a-developers-guide-for-nextjs-shopify-woocommerce) · *Waleed Shehzad Ali (Open-Source) · December 15, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
