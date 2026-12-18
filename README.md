@@ -43,10 +43,10 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 
 <!-- BLOG-POST-LIST:START -->
 - [Gemini Live 1 in a React voice chat: turning Live Interactions transcripts into chat bubbles](https://ndav.my.id/posts/gemini-live-1-in-a-react-voice-chat-turning-live-interactions-transcripts-into-chat-bubble) · *Cuelark (Open-Source) · December 17, 2026*
+- [5 Checks to See If ChatGPT and AI Overviews Can Cite Your Site](https://ndav.my.id/posts/5-checks-to-see-if-chatgpt-and-ai-overviews-can-cite-your-site) · *Detroon Shah (Open-Source) · December 17, 2026*
+- [Add a bug-report widget to a Next.js app with one script tag](https://ndav.my.id/posts/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag) · *Ankit Chaudhary (Open-Source) · December 17, 2026*
 - [Add llms.txt and an AI-Aware robots.txt to Next.js in 25 Minutes (With a Test That Catches the Classic Mistake)](https://ndav.my.id/posts/add-llmstxt-and-an-ai-aware-robotstxt-to-nextjs-in-25-minutes-with-a-test-that-catches-the) · *Muhammad Ahmad (Open-Source) · December 16, 2026*
 - [How I Built MediaOps Studio with Cloudinary: Signed Uploads, Eager Transformations, and Verified Webhooks](https://ndav.my.id/posts/how-i-built-mediaops-studio-with-cloudinary-signed-uploads-eager-transformations-and-verif) · *Rayyan Shaheer (Open-Source) · December 15, 2026*
-- [Why AI-Generated Apps Are Shipping With Wide-Open Databases](https://ndav.my.id/posts/why-ai-generated-apps-are-shipping-with-wide-open-databases) · *Baselinr Sec (Open-Source) · December 15, 2026*
-- [Why Automated Scanners Miss Supabase RLS and Auth Bugs (Real Examples)](https://ndav.my.id/posts/why-automated-scanners-miss-supabase-rls-and-auth-bugs-real-examples) · *Baselinr Sec (Open-Source) · December 15, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
