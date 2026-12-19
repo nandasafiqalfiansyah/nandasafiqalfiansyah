@@ -39,7 +39,7 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 > 
 > 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake and weather monitoring no limits.
 > 
-> 🏥 **[petafaskes](https://petafaskes.ndav.my.id/)** · Aplikasi peta terbuka (open map) dan Free Open API untuk data fasilitas kesehatan seluruh Indonesia.
+> 🏥 **[Petafaskes](https://petafaskes.ndav.my.id/)** · Aplikasi peta terbuka (open map) dan Free Open API untuk data fasilitas kesehatan seluruh Indonesia.
 
 ### Latest Articles
 
