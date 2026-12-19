@@ -37,7 +37,9 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 > 
 > 📄 **[DocuMorph](https://pdf.ndav.my.id/)** · 20 private PDF tools, with no limits.
 > 
-> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake and weather monitoring no limits..
+> 🌏 **[Quakemon](https://gempa.ndav.my.id/)** · Real-time Indonesian earthquake and weather monitoring no limits.
+> 
+> 🏥 **[petafaskes](https://petafaskes.ndav.my.id/)** · Aplikasi peta terbuka (open map) dan Free Open API untuk data fasilitas kesehatan seluruh Indonesia.
 
 ### Latest Articles
 
