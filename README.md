@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Taking an AI-built app to production: the deploy-day checklist I run](https://ndav.my.id/posts/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run) · *Tiru Kavala (Open-Source) · December 20, 2026*
+- [How I took a Next.js site to level 5 on Is It Agent Ready (and the robots.txt line that dropped it to level 1)](https://ndav.my.id/posts/how-i-took-a-nextjs-site-to-level-5-on-is-it-agent-ready-and-the-robotstxt-line-that-dropp) · *Agustín Tamayo (Open-Source) · December 19, 2026*
 - [Gemini Live 1 in a React voice chat: turning Live Interactions transcripts into chat bubbles](https://ndav.my.id/posts/gemini-live-1-in-a-react-voice-chat-turning-live-interactions-transcripts-into-chat-bubble) · *Cuelark (Open-Source) · December 17, 2026*
 - [5 Checks to See If ChatGPT and AI Overviews Can Cite Your Site](https://ndav.my.id/posts/5-checks-to-see-if-chatgpt-and-ai-overviews-can-cite-your-site) · *Detroon Shah (Open-Source) · December 17, 2026*
 - [Add a bug-report widget to a Next.js app with one script tag](https://ndav.my.id/posts/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag) · *Ankit Chaudhary (Open-Source) · December 17, 2026*
-- [# Every Invoice Was Valid. Hindsight Memory Caught the Overbilling.](https://ndav.my.id/posts/every-invoice-was-valid-hindsight-memory-caught-the-overbilling) · *mvakash08 (Open-Source) · December 17, 2026*
-- [I Built an Incident Agent That Vetoes Bad Fixes Using Hindsight](https://ndav.my.id/posts/i-built-an-incident-agent-that-vetoes-bad-fixes-using-hindsight) · *Vuppu Adithya Kumar (Open-Source) · December 17, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
