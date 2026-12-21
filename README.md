@@ -45,10 +45,10 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 
 <!-- BLOG-POST-LIST:START -->
 - [Taking an AI-built app to production: the deploy-day checklist I run](https://ndav.my.id/posts/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run) · *Tiru Kavala (Open-Source) · December 20, 2026*
-- [How I took a Next.js site to level 5 on Is It Agent Ready (and the robots.txt line that dropped it to level 1)](https://ndav.my.id/posts/how-i-took-a-nextjs-site-to-level-5-on-is-it-agent-ready-and-the-robotstxt-line-that-dropp) · *Agustín Tamayo (Open-Source) · December 19, 2026*
-- [Gemini Live 1 in a React voice chat: turning Live Interactions transcripts into chat bubbles](https://ndav.my.id/posts/gemini-live-1-in-a-react-voice-chat-turning-live-interactions-transcripts-into-chat-bubble) · *Cuelark (Open-Source) · December 17, 2026*
-- [5 Checks to See If ChatGPT and AI Overviews Can Cite Your Site](https://ndav.my.id/posts/5-checks-to-see-if-chatgpt-and-ai-overviews-can-cite-your-site) · *Detroon Shah (Open-Source) · December 17, 2026*
-- [Add a bug-report widget to a Next.js app with one script tag](https://ndav.my.id/posts/add-a-bug-report-widget-to-a-nextjs-app-with-one-script-tag) · *Ankit Chaudhary (Open-Source) · December 17, 2026*
+- [Fixing Stripe Webhook Signature Verification 400 Errors in Next.js, Express and Edge Functions](https://ndav.my.id/posts/fixing-stripe-webhook-signature-verification-400-errors-in-nextjs-express-and-edge-functio) · *Kelvarion Games (Open-Source) · December 20, 2026*
+- [Draft Preview for Strapi 5 in the Next.js App Router: Secrets, Iframes and Cookies](https://ndav.my.id/posts/draft-preview-for-strapi-5-in-the-nextjs-app-router-secrets-iframes-and-cookies) · *Tấn Phát Digital (Open-Source) · December 20, 2026*
+- [QR Table Ordering Without an App: Architecture Notes from Next.js + NestJS Projects](https://ndav.my.id/posts/qr-table-ordering-without-an-app-architecture-notes-from-nextjs-nestjs-projects) · *Tấn Phát Digital (Open-Source) · December 20, 2026*
+- [Build Your Own Private Photo Cloud for $0/Month (150GB Storage)](https://ndav.my.id/posts/build-your-own-private-photo-cloud-for-0month-150gb-storage) · *Joyce Prodipta Banerjee (Open-Source) · December 20, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
