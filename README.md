@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Be Honest: How Much of Your Build Config Do You Actually Understand?](https://ndav.my.id/posts/be-honest-how-much-of-your-build-config-do-you-actually-understand) · *Mourya Vamsi Modugula (Open-Source) · December 24, 2026*
+- [How to Let Users Delete Their Account Cleanly in Supabase and Stripe (Next.js)](https://ndav.my.id/posts/how-to-let-users-delete-their-account-cleanly-in-supabase-and-stripe-nextjs) · *Vladislav Zhirnov (Open-Source) · December 23, 2026*
+- [Building a 1,105-Question Bilingual Driving License Platform with Next.js 16, Supabase, and a Telegram Bot](https://ndav.my.id/posts/building-a-1105-question-bilingual-driving-license-platform-with-nextjs-16-supabase-and-a-) · *Getinet Amare (Open-Source) · December 23, 2026*
+- [How I Built a Free 6-Language AI & WebRTC Video Study Platform with Next.js 15, FSRS, and Zero-Cost Edge Caching](https://ndav.my.id/posts/how-i-built-a-free-6-language-ai-webrtc-video-study-platform-with-nextjs-15-fsrs-and-zero-) · *Phan Anh (Open-Source) · December 23, 2026*
 - [Next.js vs React: Rendering, Routing & Data Fetching Compared](https://ndav.my.id/posts/nextjs-vs-react-rendering-routing-data-fetching-compared) · *Elsie Rainee (Open-Source) · December 22, 2026*
-- [How I Built a 100% Client-Side Photo, Signature, and PDF Compressor for Strict Exam Portals](https://ndav.my.id/posts/how-i-built-a-100-client-side-photo-signature-and-pdf-compressor-for-strict-exam-portals) · *yin liang (Open-Source) · December 22, 2026*
-- [Building Agentic AI Systems with TypeScript, NestJS & Angular](https://ndav.my.id/posts/building-agentic-ai-systems-with-typescript-nestjs-angular) · *Leo Lanese (Open-Source) · December 22, 2026*
-- [Taking an AI-built app to production: the deploy-day checklist I run](https://ndav.my.id/posts/taking-an-ai-built-app-to-production-the-deploy-day-checklist-i-run) · *Tiru Kavala (Open-Source) · December 20, 2026*
-- [Fixing Stripe Webhook Signature Verification 400 Errors in Next.js, Express and Edge Functions](https://ndav.my.id/posts/fixing-stripe-webhook-signature-verification-400-errors-in-nextjs-express-and-edge-functio) · *Kelvarion Games (Open-Source) · December 20, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
