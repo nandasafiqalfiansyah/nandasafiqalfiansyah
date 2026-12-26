@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [Be Honest: How Much of Your Build Config Do You Actually Understand?](https://ndav.my.id/posts/be-honest-how-much-of-your-build-config-do-you-actually-understand) · *Mourya Vamsi Modugula (Open-Source) · December 24, 2026*
-- [Why our PageSpeed checker broke overnight (and how a Next.js route handler fixed it)](https://ndav.my.id/posts/why-our-pagespeed-checker-broke-overnight-and-how-a-nextjs-route-handler-fixed-it) · *PashGen (Open-Source) · December 24, 2026*
-- [How to Let Users Delete Their Account Cleanly in Supabase and Stripe (Next.js)](https://ndav.my.id/posts/how-to-let-users-delete-their-account-cleanly-in-supabase-and-stripe-nextjs) · *Vladislav Zhirnov (Open-Source) · December 23, 2026*
-- [Building a 1,105-Question Bilingual Driving License Platform with Next.js 16, Supabase, and a Telegram Bot](https://ndav.my.id/posts/building-a-1105-question-bilingual-driving-license-platform-with-nextjs-16-supabase-and-a-) · *Getinet Amare (Open-Source) · December 23, 2026*
-- [How I Built a Free 6-Language AI & WebRTC Video Study Platform with Next.js 15, FSRS, and Zero-Cost Edge Caching](https://ndav.my.id/posts/how-i-built-a-free-6-language-ai-webrtc-video-study-platform-with-nextjs-15-fsrs-and-zero-) · *Phan Anh (Open-Source) · December 23, 2026*
+- [A mobile navbar in Next.js 16 with the Popover API: a menu stuck in the top-left corner, links that don't close it, and 3 more traps I tested](https://ndav.my.id/posts/a-mobile-navbar-in-nextjs-16-with-the-popover-api-a-menu-stuck-in-the-top-left-corner-link) · *Nando Septian Husni (Open-Source) · December 25, 2026*
+- [Moving a WordPress site to Next.js without losing Google traffic](https://ndav.my.id/posts/moving-a-wordpress-site-to-nextjs-without-losing-google-traffic) · *gl0dziak (Open-Source) · December 25, 2026*
+- [How to Track ChatGPT, Perplexity & Claude Referrals Without Cookies (Next.js Edge + Cloudflare Worker)](https://ndav.my.id/posts/how-to-track-chatgpt-perplexity-claude-referrals-without-cookies-nextjs-edge-cloudflare-wo) · *Emir (Open-Source) · December 25, 2026*
+- [The Payment Webhook Arrived Twice. Did You Credit the User Twice?](https://ndav.my.id/posts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice) · *Azalea (Open-Source) · December 25, 2026*
+- [Firebase Storage rules: a download URL got past my owner-only rule](https://ndav.my.id/posts/firebase-storage-rules-a-download-url-got-past-my-owner-only-rule) · *Denys Zaichenko (Open-Source) · December 25, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
