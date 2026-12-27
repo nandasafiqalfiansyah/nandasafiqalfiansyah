@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
-- [A mobile navbar in Next.js 16 with the Popover API: a menu stuck in the top-left corner, links that don't close it, and 3 more traps I tested](https://ndav.my.id/posts/a-mobile-navbar-in-nextjs-16-with-the-popover-api-a-menu-stuck-in-the-top-left-corner-link) · *Nando Septian Husni (Open-Source) · December 25, 2026*
-- [Moving a WordPress site to Next.js without losing Google traffic](https://ndav.my.id/posts/moving-a-wordpress-site-to-nextjs-without-losing-google-traffic) · *gl0dziak (Open-Source) · December 25, 2026*
-- [How to Track ChatGPT, Perplexity & Claude Referrals Without Cookies (Next.js Edge + Cloudflare Worker)](https://ndav.my.id/posts/how-to-track-chatgpt-perplexity-claude-referrals-without-cookies-nextjs-edge-cloudflare-wo) · *Emir (Open-Source) · December 25, 2026*
-- [The Payment Webhook Arrived Twice. Did You Credit the User Twice?](https://ndav.my.id/posts/the-payment-webhook-arrived-twice-did-you-credit-the-user-twice) · *Azalea (Open-Source) · December 25, 2026*
-- [Firebase Storage rules: a download URL got past my owner-only rule](https://ndav.my.id/posts/firebase-storage-rules-a-download-url-got-past-my-owner-only-rule) · *Denys Zaichenko (Open-Source) · December 25, 2026*
+- [Why new Date() Dropped Flights From Our Next.js Search: Zero-Dependency Timezone Filtering in TypeScript](https://ndav.my.id/posts/why-new-date-dropped-flights-from-our-nextjs-search-zero-dependency-timezone-filtering-in-) · *Aleksandr Astafev (Open-Source) · December 26, 2026*
+- [Day 2 on Sanjeevani: Indic Negation Highlighting, Zero-Timestamp Audio Follow-Along & SBAR Review](https://ndav.my.id/posts/day-2-on-sanjeevani-indic-negation-highlighting-zero-timestamp-audio-follow-along-sbar-rev) · *Jiten Dhull (Open-Source) · December 26, 2026*
+- [QRFleet: from a QR on a van to a closed inspection](https://ndav.my.id/posts/qrfleet-from-a-qr-on-a-van-to-a-closed-inspection) · *Àlex Guardiola (Open-Source) · December 26, 2026*
+- [We let people publish a page before they sign up. Here is what broke first](https://ndav.my.id/posts/we-let-people-publish-a-page-before-they-sign-up-here-is-what-broke-first) · *LandEmpire (Open-Source) · December 26, 2026*
+- [Cutting AI Agent Token Overhead by 97% with Accept: text/markdown in Next.js 16 (and Avoiding CDN Cache Poisoning)](https://ndav.my.id/posts/cutting-ai-agent-token-overhead-by-97-with-accept-textmarkdown-in-nextjs-16-and-avoiding-c) · *André Sheydin (Open-Source) · December 26, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
