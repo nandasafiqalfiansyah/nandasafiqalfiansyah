@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Our website was lying to Google in three languages, and every page looked fine](https://ndav.my.id/posts/our-website-was-lying-to-google-in-three-languages-and-every-page-looked-fine) · *Phạm Phú Tài (Open-Source) · December 28, 2026*
+- [What 7 AI Search Engines Actually Cite: Empirical Logs From Testing an Indie Web Project and a Common Developer Name](https://ndav.my.id/posts/what-7-ai-search-engines-actually-cite-empirical-logs-from-testing-an-indie-web-project-an) · *Bryce Yu (Open-Source) · December 28, 2026*
+- [Zero Child PII, Server-Side Guardrails, and Stopping Localhost From Polluting Analytics on Cloudflare Workers](https://ndav.my.id/posts/zero-child-pii-server-side-guardrails-and-stopping-localhost-from-polluting-analytics-on-c) · *Reyk Berg (Open-Source) · December 28, 2026*
 - [Why new Date() Dropped Flights From Our Next.js Search: Zero-Dependency Timezone Filtering in TypeScript](https://ndav.my.id/posts/why-new-date-dropped-flights-from-our-nextjs-search-zero-dependency-timezone-filtering-in-) · *Aleksandr Astafev (Open-Source) · December 26, 2026*
 - [Day 2 on Sanjeevani: Indic Negation Highlighting, Zero-Timestamp Audio Follow-Along & SBAR Review](https://ndav.my.id/posts/day-2-on-sanjeevani-indic-negation-highlighting-zero-timestamp-audio-follow-along-sbar-rev) · *Jiten Dhull (Open-Source) · December 26, 2026*
-- [QRFleet: from a QR on a van to a closed inspection](https://ndav.my.id/posts/qrfleet-from-a-qr-on-a-van-to-a-closed-inspection) · *Àlex Guardiola (Open-Source) · December 26, 2026*
-- [We let people publish a page before they sign up. Here is what broke first](https://ndav.my.id/posts/we-let-people-publish-a-page-before-they-sign-up-here-is-what-broke-first) · *LandEmpire (Open-Source) · December 26, 2026*
-- [Cutting AI Agent Token Overhead by 97% with Accept: text/markdown in Next.js 16 (and Avoiding CDN Cache Poisoning)](https://ndav.my.id/posts/cutting-ai-agent-token-overhead-by-97-with-accept-textmarkdown-in-nextjs-16-and-avoiding-c) · *André Sheydin (Open-Source) · December 26, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
