@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Next.js in front of an old CMS: move one section at a time and avoid the redirect loop](https://ndav.my.id/posts/nextjs-in-front-of-an-old-cms-move-one-section-at-a-time-and-avoid-the-redirect-loop) · *VladimirDev (Open-Source) · December 30, 2026*
 - [Next.js `notFound()` vs Returning a 404 Page in App Router: When Each One Actually Triggers and What the Difference Costs You](https://ndav.my.id/posts/nextjs-notfound-vs-returning-a-404-page-in-app-router-when-each-one-actually-triggers-and-) · *jsmanifest (Open-Source) · December 29, 2026*
 - [Why Our Next.js /opengraph-image Routes Stayed cf-cache-status: DYNAMIC (And How Fixing Middleware Cut Origin Hits by 70%)](https://ndav.my.id/posts/why-our-nextjs-opengraph-image-routes-stayed-cf-cache-status-dynamic-and-how-fixing-middle) · *Benjian Dai (Open-Source) · December 29, 2026*
-- [Our website was lying to Google in three languages, and every page looked fine](https://ndav.my.id/posts/our-website-was-lying-to-google-in-three-languages-and-every-page-looked-fine) · *Phạm Phú Tài (Open-Source) · December 28, 2026*
-- [What 7 AI Search Engines Actually Cite: Empirical Logs From Testing an Indie Web Project and a Common Developer Name](https://ndav.my.id/posts/what-7-ai-search-engines-actually-cite-empirical-logs-from-testing-an-indie-web-project-an) · *Bryce Yu (Open-Source) · December 28, 2026*
-- [Zero Child PII, Server-Side Guardrails, and Stopping Localhost From Polluting Analytics on Cloudflare Workers](https://ndav.my.id/posts/zero-child-pii-server-side-guardrails-and-stopping-localhost-from-polluting-analytics-on-c) · *Reyk Berg (Open-Source) · December 28, 2026*
+- [Moving Next.js Onto One Box](https://ndav.my.id/posts/moving-nextjs-onto-one-box) · *kushagra sharma (Open-Source) · December 29, 2026*
+- [How I Built 43 Browser-Local Image Tools at $0/mo (Next.js Static Export + WebGPU/WASM)](https://ndav.my.id/posts/how-i-built-43-browser-local-image-tools-at-0mo-nextjs-static-export-webgpuwasm) · *Ansuj Kumar Meher (Open-Source) · December 29, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
