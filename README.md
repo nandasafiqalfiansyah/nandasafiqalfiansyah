@@ -44,11 +44,11 @@ Perkenalkan nama saya **Nanda Safiq alfiansyah** An independent Software Enginee
 ### Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Stop Rebuilding Forms — Part 2: From Reusable Forms to Production-Ready Workflows](https://ndav.my.id/posts/stop-rebuilding-forms-part-2-from-reusable-forms-to-production-ready-workflows) · *Kai Hotz (Open-Source) · January 1, 2027*
 - [I built OurSpace, an open-source 2006 MySpace clone with no algorithms (looking for contributors!)](https://ndav.my.id/posts/i-built-ourspace-an-open-source-2006-myspace-clone-with-no-algorithms-looking-for-contribu) · *dlewis-sh (Open-Source) · December 31, 2026*
 - [Shipping 7 Public iOS/macOS Apps and 20+ Next.js/Shopify Storefronts Under One Stack](https://ndav.my.id/posts/shipping-7-public-iosmacos-apps-and-20-nextjsshopify-storefronts-under-one-stack) · *Prince Jain (Open-Source) · December 31, 2026*
-- [Next.js in front of an old CMS: move one section at a time and avoid the redirect loop](https://ndav.my.id/posts/nextjs-in-front-of-an-old-cms-move-one-section-at-a-time-and-avoid-the-redirect-loop) · *VladimirDev (Open-Source) · December 30, 2026*
-- [Next.js `notFound()` vs Returning a 404 Page in App Router: When Each One Actually Triggers and What the Difference Costs You](https://ndav.my.id/posts/nextjs-notfound-vs-returning-a-404-page-in-app-router-when-each-one-actually-triggers-and-) · *jsmanifest (Open-Source) · December 29, 2026*
-- [Why Our Next.js /opengraph-image Routes Stayed cf-cache-status: DYNAMIC (And How Fixing Middleware Cut Origin Hits by 70%)](https://ndav.my.id/posts/why-our-nextjs-opengraph-image-routes-stayed-cf-cache-status-dynamic-and-how-fixing-middle) · *Benjian Dai (Open-Source) · December 29, 2026*
+- [How I Built 9 Zero-Upload Image & Creator Tools in Next.js Using HTML5 Canvas (100/100 Mobile PageSpeed)](https://ndav.my.id/posts/how-i-built-9-zero-upload-image-creator-tools-in-nextjs-using-html5-canvas-100100-mobile-p) · *Kikpin (Open-Source) · December 31, 2026*
+- [2026: The Ship Log — Verifiable Engineering Archive with Live Gemini Q&A & Solana Devnet Memo](https://ndav.my.id/posts/2026-the-ship-log-verifiable-engineering-archive-with-live-gemini-qa-solana-devnet-memo) · *Raja Rajak (Open-Source) · December 31, 2026*
 <!-- BLOG-POST-LIST:END -->
 
 [View all articles →](https://ndav.my.id/posts)
